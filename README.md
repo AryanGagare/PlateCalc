@@ -1,4 +1,4 @@
-# OpenCalc Project
+# PlateCalc Project
 
 **Aryan Gagare** — 2025B3PS1394G
 

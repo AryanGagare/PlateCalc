@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Model Weights
+*.pt
+
+# Dataset
+data/
+
+# Environment Variables
+.env
